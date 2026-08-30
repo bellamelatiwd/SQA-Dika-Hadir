@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-05T02:34:28 WIB" name="Surefire suite" finished-at="2026-03-05T02:34:45 WIB" duration-ms="16841">
+    <groups>
+    </groups>
+    <test started-at="2026-03-05T02:34:28 WIB" name="Surefire test" finished-at="2026-03-05T02:34:45 WIB" duration-ms="16841">
+      <class name="com.bella.juaracoding.tests.KoreksiFailTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.bella.juaracoding.tests.KoreksiFailTest@525f1e4e]" started-at="2026-03-05T02:34:28 WIB" name="setUp" finished-at="2026-03-05T02:34:36 WIB" duration-ms="8435" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="shouldRejectSubmitWhenAllFieldsEmpty()[pri:0, instance:com.bella.juaracoding.tests.KoreksiFailTest@525f1e4e]" started-at="2026-03-05T02:34:36 WIB" name="shouldRejectSubmitWhenAllFieldsEmpty" finished-at="2026-03-05T02:34:44 WIB" duration-ms="7281" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- shouldRejectSubmitWhenAllFieldsEmpty -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.bella.juaracoding.tests.KoreksiFailTest@525f1e4e]" started-at="2026-03-05T02:34:44 WIB" name="tearDown" finished-at="2026-03-05T02:34:45 WIB" duration-ms="1110" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.bella.juaracoding.tests.KoreksiFailTest -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>

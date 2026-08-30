@@ -1,0 +1,33 @@
+-------------------------------------------------------------------------------
+Test set: com.bella.juaracoding.tests.HistoryAbsensiTest
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 10.96 s <<< FAILURE! -- in com.bella.juaracoding.tests.HistoryAbsensiTest
+com.bella.juaracoding.tests.HistoryAbsensiTest.shouldShowHistoryAbsensiList -- Time elapsed: 10.95 s <<< ERROR!
+org.openqa.selenium.ElementClickInterceptedException: 
+element click intercepted: Element <p class="MuiTypography-root MuiTypography-body1 css-1smsyc3">...</p> is not clickable at point (939, 721). Other element would receive the click: <div class="MuiBox-root css-qpbopa">...</div>
+  (Session info: chrome=145.0.7632.110)
+Build info: version: '4.22.0', revision: 'c5f3146703*'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.3', java.version: '25.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [b94780ffa8eb8ffe0b02fcf4cf864939, clickElement {id=f.66536298001FEC0D1A6217160906FA63.d.1C0C987F6866AFAE05166CF26B838576.e.49}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.110, chrome: {chromedriverVersion: 145.0.7632.117 (de4e5d6e13b..., userDataDir: /var/folders/wl/p6ghhv317kd...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50667}, goog:processID: 7486, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: mac, proxy: Proxy(), se:cdp: ws://localhost:50667/devtoo..., se:cdpVersion: 145.0.7632.110, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on mac (b94780ffa8eb8ffe0b02fcf4cf864939)] -> xpath: //*[contains(text(),'Selengkapnya')]]
+Session ID: b94780ffa8eb8ffe0b02fcf4cf864939
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:483)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
+	at com.bella.juaracoding.pages.HistoryPage.openHistoryPage(HistoryPage.java:37)
+	at com.bella.juaracoding.tests.HistoryAbsensiTest.shouldShowHistoryAbsensiList(HistoryAbsensiTest.java:20)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+

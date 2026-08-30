@@ -1,0 +1,6 @@
+com/bella/juaracoding/BaseTest.class
+com/bella/juaracoding/tests/AbsenKeluarTest.class
+com/bella/juaracoding/pages/LoginPage.class
+com/bella/juaracoding/pages/KoreksiAbsenPage.class
+com/bella/juaracoding/tests/AbsenFailTest.class
+com/bella/juaracoding/pages/AbsennPage.class
